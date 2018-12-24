@@ -5,7 +5,7 @@ U-Frame
         2. Run the manage.py script passing to it the vendor ID and product ID.
         3. Now the driver is loaded to the kernel, you can start making your program.
 
-![](https://drive.google.com/open?id=17oyigjVLR9UDTj7KiawwZ1Xdgwy8WUM0)
+![](https://github.com/samirian/U-Frame/blob/master/Software-Documents/images/how%20to%20use%20manage%20script.png)
 
     • Simple example:
         1. 
